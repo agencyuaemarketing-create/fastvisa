@@ -125,7 +125,7 @@ export default function AboutPage() {
             </h2>
             <div className="max-w-4xl mx-auto">
               <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                Being based in Dubai gives us unique insights into the UAE's immigration landscape and regional visa requirements. Our strategic location allows us to provide:
+                Being based in Dubai gives us unique insights into the UAE&apos;s immigration landscape and regional visa requirements. Our strategic location allows us to provide:
               </p>
               <ul className="space-y-4 text-lg text-gray-700">
                 <li className="flex items-start">

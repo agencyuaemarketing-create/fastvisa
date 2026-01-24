@@ -25,7 +25,7 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="text-xl md:text-2xl text-blue-100">
-              We're here to help with all your visa and immigration needs
+              We&apos;re here to help with all your visa and immigration needs
             </p>
           </div>
         </div>
@@ -42,7 +42,7 @@ export default function ContactPage() {
                   Get in Touch
                 </h2>
                 <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-                  Have questions about our visa services? Need consultation for your immigration needs? We're here to help! Reach out to us through any of the following channels.
+                  Have questions about our visa services? Need consultation for your immigration needs? We&apos;re here to help! Reach out to us through any of the following channels.
                 </p>
               </div>
 
