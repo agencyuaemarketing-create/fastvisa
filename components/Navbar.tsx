@@ -10,10 +10,10 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'About Us', path: '/about' },
-    { name: 'Services', path: '/services' },
-    { name: 'Location', path: '/location' },
-    { name: 'Contact', path: '/contact' },
+    { name: 'About Us', path: '/abouta' },
+    { name: 'Services', path: '/servicesa' },
+    { name: 'Location', path: '/locationa' },
+    { name: 'Contact', path: '/contacta' },
   ]
 
   return (
