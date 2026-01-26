@@ -4,6 +4,7 @@ import Services from '@/components/Services'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import LocationPreview from '@/components/LocationPreview'
 import CTASection from '@/components/CTASection'
+import DocumentsPage from '@/components/documetns'
 
 export const metadata: Metadata = {
   title: 'Home - Fast & Trusted Visa Consultancy in Dubai',
@@ -22,6 +23,7 @@ export default function Home() {
     <>
       <Hero />
       <Services />
+      <DocumentsPage/>
       <WhyChooseUs />
       <LocationPreview />
       <CTASection />
