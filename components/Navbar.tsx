@@ -13,8 +13,8 @@ export default function Navbar() {
     { name: 'About Us', path: '/about' },
     { name: 'Services', path: '/services' },
     { name: 'Documents', path: '/documents' }, // ✅ NEW
-    { name: 'Location', path: '/locationa' },
-    { name: 'Contact', path: '/contacta' },
+    { name: 'Location', path: '/location' },
+    { name: 'Contact', path: '/contact' },
   ]
 
   return (
