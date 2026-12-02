@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { headers } from 'next/headers'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/Navbar'
@@ -6,8 +7,10 @@ import Footer from '@/components/Footer'
 import FloatingButtons from '@/components/FloatingButtons'
 
 const inter = Inter({ subsets: ['latin'] })
+const siteUrl = 'https://fastvisadocuments.com'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: 'Fast Visa Consultant - Professional Visa Services in Dubai, UAE',
     template: '%s | Fast Visa Consultant'
@@ -36,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_AE',
-    url: 'https://fastvisaconsultant.ae',
+    url: siteUrl,
     siteName: 'Fast Visa Consultant',
     title: 'Fast Visa Consultant - Professional Visa Services in Dubai, UAE',
     description: 'Professional visa and immigration consultancy services in Dubai. Expert guidance, fast processing, and trusted support.',
@@ -78,8 +81,13 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  const canonicalPath = headers().get('x-canonical-path') ?? '/'
+
   return (
     <html lang="en">
+      <head>
+        <link rel="canonical" href={`${siteUrl}${canonicalPath}`} />
+      </head>
       <body className={inter.className}>
         <Navbar />
         <main className="min-h-screen">
